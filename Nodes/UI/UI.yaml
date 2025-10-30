@@ -665,19 +665,15 @@ Children:
                 - Name: accountSid
                   Type: BaseDataVariableType
                   DataType: String
-                  Value: "AC40619b443e1f49fe99cf6a1169bffdcf"
                 - Name: authToken
                   Type: BaseDataVariableType
                   DataType: String
-                  Value: "f13697de83cbacb3cff245c861ea3250"
                 - Name: fromNumber
                   Type: BaseDataVariableType
                   DataType: String
-                  Value: "+16363248255"
                 - Name: toNumber
                   Type: BaseDataVariableType
                   DataType: String
-                  Value: "+523321847445"
                 - Name: messageBody
                   Type: BaseDataVariableType
                   DataType: String
