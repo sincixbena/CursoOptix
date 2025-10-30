@@ -1,0 +1,7 @@
+Name: Subscriber
+Id: g=8248a9be1ca9b1ec044093ee7e07a887
+Type: FolderType
+Children:
+- Name: TankLevel
+  Type: BaseDataVariableType
+  DataType: Float

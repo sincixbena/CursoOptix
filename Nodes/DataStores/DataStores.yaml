@@ -1,0 +1,146 @@
+Name: DataStores
+Type: DataStoresCategoryFolder
+Children:
+- Name: RemoteInfluxDBDatabase1
+  Id: g=c783754e3803903ac612e10bead3e876
+  Type: InfluxDBStoreRemote
+  Children:
+  - Name: Server
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "us-east-1-1.aws.cloud2.influxdata.com"
+  - Name: Port
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 443
+  - Name: UseSSL
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: SFEnabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: SFBufferMaxSize
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1000
+  - Name: SFBufferUsage
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: SFBufferOverflow
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: SFBufferOverwrite
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Tables
+    Type: BaseObjectType
+    Children:
+    - Name: CursoOptix
+      Type: RemoteInfluxDBStoreTable
+      Children:
+      - Name: Tags
+        Type: BaseObjectType
+      - Class: Reference
+        Target: ns=8;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=8;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=8;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=8;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: Nivel 1
+          Type: StoreColumn
+          DataType: Float
+        - Name: Nivel 2
+          Type: StoreColumn
+          DataType: Float
+        - Name: PH 1
+          Type: StoreColumn
+          DataType: Float
+        - Name: PH 2
+          Type: StoreColumn
+          DataType: Float
+        - Name: Bomba
+          Type: StoreColumn
+          DataType: Float
+  - Name: Token
+    Type: BaseDataVariableType
+    DataType: Password
+    SecretValue: iyshRtDoBcJ2uFE3jsMjQ/FuOpOlox4ADcg41Dw/OBm9QgSduWZdQbnuvPzgozDfgHVb+AlOLRrF5hE1Ee1D9H4u5pQUCMSHWVPGPrm/Iykd5X/XeAunqadXB/0S7LOSsDJtt054KfOMlcE31qcOvgbUrfc=
+  - Name: Organization
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "SIV-GDL"
+  - Name: Bucket
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "OptixCloud"
+  - Name: MaxColumnNameLength
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=8;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=59
+    Direction: Forward
+  - Name: ServerCertificate
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "ns=7;%PROJECTDIR%/PKI/Issuers/Certs/us-east-1-1.aws.cloud2.influxdata.pem"

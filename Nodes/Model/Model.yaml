@@ -1,0 +1,25 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Nivel 1
+  Id: g=e0a5641a8955ed48091535dadf683b46
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Nivel 2
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PH 1
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PH 2
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Bomba
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Mensaje
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
+- File: Publisher/Publisher.yaml
+- File: Subscriber/Subscriber.yaml
